@@ -7,6 +7,8 @@ from app.config import get_settings, init_directories
 from app.routes import generation_router, files_router, health_router, search_router
 from app.services import OpenAIService, FalService
 
+import utils.transport
+import utils.session
 # Initialize directories on startup
 @asynccontextmanager
 async def lifespan(_: FastAPI):
